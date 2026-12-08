@@ -62,8 +62,8 @@ export const JsonFormsDemo: FC = () => {
   return (
     <Grid
       container
-      justifyContent={'center'}
       spacing={1}
+      sx={{ justifyContent: 'center' }}
       style={classes.container}>
       <Grid size={{ sm: 6 }}>
         <Typography variant={'h4'}>Bound data</Typography>
